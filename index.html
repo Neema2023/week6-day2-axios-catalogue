@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Catalogue</title>
+</head>
+<body class="bg-indigo-50 text-slate-900">
+  <header class="bg-indigo-800 p-6 text-white">
+    <h1 class="text-3xl font-bold text-cyan-300">Product Catalogue</h1>
+    <div class="mt-4 flex flex-wrap gap-3">
+      <input id="search" type="search" aria-label="Search products" placeholder="Search products" class="rounded-lg bg-white p-2 text-slate-900">
+      <select id="category" aria-label="Category" class="rounded-lg bg-white p-2 text-slate-900"><option value="">All categories</option></select>
+    </div>
+  </header>
+  <main class="mx-auto max-w-5xl p-4">
+    <p id="status" class="mb-3" aria-live="polite"></p>
+    <ul id="grid" class="grid grid-cols-2 gap-3 md:grid-cols-4"></ul>
+    <button id="more" hidden class="mx-auto mt-6 block rounded-lg bg-indigo-800 px-6 py-2 text-white">Load more</button>
+  </main>
+  <dialog id="details" class="m-auto w-11/12 max-w-md rounded-xl p-5 backdrop:bg-black/60">
+    <div id="details-body"></div>
+    <form method="dialog"><button class="mt-4 rounded-lg bg-indigo-800 px-4 py-2 text-white">Close</button></form>
+  </dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
